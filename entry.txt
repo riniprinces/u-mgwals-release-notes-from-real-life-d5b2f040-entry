@@ -1,0 +1,1 @@
+v2.4.0 — Fixed: socks now leave the drawer in matching pairs. Known issue: the dryer still eats one per load and denies everything.
